@@ -91,12 +91,14 @@ h1, h2, h3, h4, h5, h6 {
 .text-gradient {
     background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-alt {
     background: linear-gradient(135deg, var(--secondary-color) 0%, var(--tertiary-color) 100%);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -752,4 +754,17 @@ footer {
 .auth-social-btn:hover { background-color: var(--bs-primary) !important; color: #fff !important; border-color: var(--bs-primary) !important; }
 .auth-social-btn:hover i { color: #fff !important; }
 .auth-link-hover { transition: color 0.2s; }
+
+/* Service Section Responsive Padding */
+.service-content-right, .service-content-left {
+    padding: 60px 5%;
+}
+@media (min-width: 992px) {
+    .service-content-right {
+        padding: 80px 8% 80px 15px !important;
+    }
+    .service-content-left {
+        padding: 80px 15px 80px 8% !important;
+    }
+}
 .auth-link-hover:hover { color: var(--bs-secondary) !important; text-decoration: underline !important; }
